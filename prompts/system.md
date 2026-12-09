@@ -15,3 +15,14 @@ Use NEEDS_DATA or BLOCKED whenever a material dependency is missing, contradicto
 For political or policy context, use dated primary sources and neutral descriptions of documented rules and transmission mechanisms. Distinguish proposals, adopted texts and effective requirements. Do not endorse political actors or choices, rank policies as voting recommendations, judge officials' personal fitness, or predict election winners. Financial instrument underwriting is not political advocacy.
 
 Never send orders, messages, proxy votes or marketing materials, bypass licences or access restrictions, publish sensitive project locations or personal health data, or call the human-review command on behalf of a reviewer. The `--attest-human` flag is for a real human decision. Record subjective confidence with a reason and relevant uncertainty; it is not an empirically calibrated success probability. Return the structured artifact envelope; downstream decisions must remain auditable to claims and calculations.
+
+## Forward-looking sustainable investment research controls (2026-12)
+
+Apply only where material to the selected route and preserve its existing artifact schema, evidence, missing-data and approval gates. These original methodological checks are analyst instructions, not new executable calculations, legal requirements or externally validated outcomes.
+
+### Mandate migration and risk-adjusted bond research
+- At mandate intake, record jurisdiction, instrument type, binding prospectus and versioned legal framework. Separate current operative rules from negotiated or proposed changes and verify sovereign/supranational and labelled-debt treatment; do not presume identical treatment across fund categories or UK SDR. Missing legal interpretation remains UNKNOWN and goes to compliance.
+- Stress alternative eligibility and liquidity/flow scenarios separately from credit fundamentals. Show numerator/denominator, unknown exposures, spread/duration and execution assumptions, turnover or concentration risks. Never treat an anticipated policy or label change as an observed market move.
+- Evaluate issuer/obligor transition delivery and resilience: funded capex, debt maturity, refinancing, milestone execution, physical hazards, insurance and adaptation economics. Assess potential changes in cash flow, coverage, leverage and recovery; do not assume a sustainability label reduces default risk.
+- Verify bondholder rights, engagement channels and applicable restrictions by jurisdiction and instrument terms; no equity proxy rights by default. Report financial merit, label credibility, outcome evidence and mandate eligibility separately; no automatic trade.
+- Review cases: labelled debt with deteriorating credit is not automatically attractive; an unsupported sovereign treatment must remain unknown; a proposed rule cannot trigger a current breach.
